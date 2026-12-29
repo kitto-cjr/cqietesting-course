@@ -30,14 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "dcfd872e47ef26177afc326a47ddb117"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-002",
@@ -60,14 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "400c04e8946d97981373e86d07ea77e5"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-003",
@@ -90,14 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "7a64f3287a6d079debd843e31778eab1"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-004",
@@ -121,14 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "d09bf5e31ab7b4dc33cca6ff49163bc4"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-005",
@@ -151,14 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "d58b95384ecc347dfe4be8b4059537fb"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-006",
@@ -181,14 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "e5ceb5e7cfef83537a8cf1a686282153"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-007",
@@ -211,14 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "跳过",
-      "actual": "重复提交幂等未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "b20176bc8ffdacdf18de9a41bb771b8e"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-008",
@@ -242,14 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "6b5dc92d671e60a14e0691d41f28f8dd"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-009",
@@ -272,14 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "307d2f8efa3c59f3bb03616a14e30f80"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-010",
@@ -302,14 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "18821fb404dd2e68d135ca49c3dcd72d"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-011",
@@ -332,14 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "跳过",
-      "actual": "重复提交幂等未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "12df930cddf4dc72e297b87a7b560b90"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-012",
@@ -363,14 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "16286ec87f6486c007efb87bb1cb5959"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-013",
@@ -393,14 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "abecd871c99f1a5d0269b77faee162bf"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-014",
@@ -423,14 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "a4076789e57a0de1d1f96cb87cb7795b"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-015",
@@ -452,14 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "94e7b30f11648a3f5d23bffaad7faaa5"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-016",
@@ -483,14 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "68f1cd69bd56271141135c942102a818"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-017",
@@ -513,14 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "5bf3d66869d527c820a0b6b167b9f2d8"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-018",
@@ -543,14 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "efb45abe211059ffe4b5860127a2edef"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-019",
@@ -574,14 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "c3b40c8780ee5f559b05214c1d8c2200"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-020",
@@ -604,14 +604,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-02-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "4c585d4a0253183a0481023432efd4fb"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-021",
@@ -634,14 +634,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-02-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "d19b424bd1180d4fe645cdfb00ab8b59"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-022",
@@ -665,14 +665,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "7409875c59fb54d93cdee1ab63392866"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-023",
@@ -695,14 +695,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-02-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "ecd46c46f85353a14a43e9aadc12c88a"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-024",
@@ -725,14 +725,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-02-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "c019da292b0692e4529022698207776f"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-025",
@@ -755,14 +755,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-02-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "7c470b2e0f158ca3215f8fd3e4a38407"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-026",
@@ -785,14 +785,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-02-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "50325af36638cb41a2aed1919cce129f"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-027",
@@ -816,14 +816,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-03",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "9c9d6470a391b78ffecd5cc7fa609d1b"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-028",
@@ -847,14 +847,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-04",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "1ba47289ce28ed3861c8fff4df5bdbbf"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-029",
@@ -877,14 +877,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-02-04",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "976b15129416761464b4b77690fb193e"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-030",
@@ -907,14 +907,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-02-04",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "925dea12284b3df724d49aa71d15d7d9"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-031",
@@ -938,14 +938,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "1acebf494dabaf04f8f5e232bf095adc"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-032",
@@ -968,14 +968,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-02-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "e03902c91cdd229419c06f3f5a8d832b"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-033",
@@ -998,14 +998,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-02-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "c869c77e44503d32a4a98b4a013ccc8f"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-034",
@@ -1028,14 +1028,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-02-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "c281e46f6f6c0451d6f6d38931804e62"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-035",
@@ -1058,14 +1058,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-02-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "4ff6622f21f358c6da05ef074178ff72"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-036",
@@ -1089,14 +1089,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-06",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "99157d311d55dd3479c282bfeb8337a4"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-037",
@@ -1120,14 +1120,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-07",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "55238638d7e90e2c6e4a2fad8e4563a6"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-038",
@@ -1150,14 +1150,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-02-07",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "eebaa38f4089985cabeb33d8564087be"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-039",
@@ -1180,14 +1180,14 @@
         "列表条数不变"
       ],
       "trace": "FR-02-07",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "ff8ad12526e54cff2c928d719afffc7f"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-040",
@@ -1210,14 +1210,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-02-07",
-      "status": "跳过",
-      "actual": "重复提交幂等未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "2033e26b3ea035dbadf331de92dde95b"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-041",
@@ -1241,14 +1241,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-08",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "9f67cb6bfb9a852f2b92781622e6ae5e"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-042",
@@ -1272,14 +1272,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-09",
-      "status": "未通过",
-      "actual": "活动标题留空仍可保存（活动 id=10、11 标题为空），后端未做标题非空校验。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
-      "bugId": "8",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "abeb0381b525eedd0d2027a330fa1dff"
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
+      "bugId": "",
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-043",
@@ -1303,14 +1303,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-10",
-      "status": "未通过",
-      "actual": "活动起止日期倒置仍可保存（活动 id=8，开始 2026-12-30、结束 2026-12-01），后端未校验时间先后。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
-      "bugId": "9",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "e28d0d47b80a018e89ee40622478f4db"
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
+      "bugId": "",
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-044",
@@ -1334,14 +1334,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-11",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "f94d6e3f9a19abffe884c7c624b1b409"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-045",
@@ -1365,14 +1365,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-12",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "20b25909f95ac32d31be95027d87a434"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-046",
@@ -1395,14 +1395,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-02-12",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "305c5d39fefb438e0c28c004710a70f2"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-047",
@@ -1425,14 +1425,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-02-12",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "35a47b7a98dd909dba00d04cd2e4b532"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-048",
@@ -1456,14 +1456,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-13",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "dfa10582c09d02a77d91981e8e494f50"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-049",
@@ -1487,14 +1487,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-14",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "53ecaa8f988a065ccf50f4ad6293ae59"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-050",
@@ -1517,14 +1517,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-02-14",
-      "status": "未通过",
-      "actual": "活动标题留空仍可保存（活动 id=10、11 标题为空），后端未做标题非空校验。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
-      "bugId": "8",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "fb3faf1dfcb1e7bdc1fbef2b3b934b30"
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
+      "bugId": "",
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-051",
@@ -1547,14 +1547,14 @@
         "列表条数不变"
       ],
       "trace": "FR-02-14",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "473f18b97104238e66247d2b906266bc"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-052",
@@ -1577,14 +1577,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "FR-02-14",
-      "status": "跳过",
-      "actual": "重复提交幂等未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "762c8cf5df538f0c470e892974f10903"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-053",
@@ -1608,14 +1608,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-15",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "6ec190b11a7accc7534a62b2c61aac27"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-054",
@@ -1639,14 +1639,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-16",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "a21d9e6cb60f8edbd54609cbba474030"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-055",
@@ -1670,14 +1670,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-17",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "5b6c91041f410337d91125ef083bff40"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-056",
@@ -1700,14 +1700,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-02-17",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "53486e0f71409a1c81559480277e8dbc"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-057",
@@ -1730,14 +1730,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-02-17",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "018f0eb23dfb6ef6d61cbc0b0ee8d0c0"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-058",
@@ -1761,14 +1761,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-18",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "98b0887549e95aebd47030c02a4725b7"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-059",
@@ -1791,14 +1791,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "FR-02-18",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "c284bb092bcbac83bf9e5c1b91d900de"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-060",
@@ -1821,14 +1821,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "FR-02-18",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "ca66ef1538a209f70ea8894f64c7ebd9"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-061",
@@ -1850,14 +1850,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "FR-02-18",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "0001eb8ecddbf9ea0e6a69d6597be481"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-062",
@@ -1880,14 +1880,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-02-18",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "75135df9a31961d1ee1b943b566b4729"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-063",
@@ -1910,14 +1910,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-02-18",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "3f5bd4d92196184bdc7d3c4032ce833d"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-064",
@@ -1941,14 +1941,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-19",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "87067a07c3e616f87632b4b586a847c7"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-065",
@@ -1971,14 +1971,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-02-19",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "7960295976a1b14eaee672645d2ef704"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-066",
@@ -2001,14 +2001,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-02-19",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "244cc2fceea941db0a76f75f2f3cc94c"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-067",
@@ -2032,14 +2032,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-20",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "9dcfaf217b811a56dfc7f16b755c1915"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-068",
@@ -2062,14 +2062,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "FR-02-20",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "ae29194cf6bd3125a8fd8ab4ffee8598"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-069",
@@ -2092,14 +2092,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "FR-02-20",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "78b2efa564bb581cf14459fb96a618ed"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-070",
@@ -2123,14 +2123,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-21",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "56b3c73e45a44054524b347ce5a9e5a5"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-071",
@@ -2154,14 +2154,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-22",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "0d27e3c85d18aa5ca9070e28ab1457f9"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-072",
@@ -2185,14 +2185,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-02-23",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "6cc73dd1f73ba0a62b8bb5a7a8e860f6"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-073",
@@ -2215,14 +2215,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "edb47f35c8ef8630a82e4391876b89dc"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-074",
@@ -2245,14 +2245,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "跳过",
-      "actual": "唯一性冲突校验未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "069b7e33ad1c04621a67127763ecc704"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-075",
@@ -2275,14 +2275,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "d4983d7eafa1dec108daa74994dd9d85"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-076",
@@ -2305,14 +2305,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "350baaf3ae4b9c16472fd27b8d2eec8c"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-077",
@@ -2335,14 +2335,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "f12fde2cf3f0517bee592d35a81083cc"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-078",
@@ -2365,14 +2365,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "跳过",
-      "actual": "重复提交幂等未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "589c235a94e539dbbe344fcd3a8eb3ca"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-079",
@@ -2394,14 +2394,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "权限/越权访问未在本环境做专项验证。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "50a304d73dff3b481124e3f93886f088"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-080",
@@ -2423,14 +2423,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "权限/越权访问未在本环境做专项验证。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "49b7c2a80e56c251e05f617e673b26d1"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-081",
@@ -2451,14 +2451,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "性能指标未在本环境压测验证。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "24defe3ad0de349a22b5aa669fdfa2d2"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-082",
@@ -2479,14 +2479,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "性能指标未在本环境压测验证。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "3f085457c1bcfa3c9509e37b6033cc13"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-083",
@@ -2507,14 +2507,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "跳过",
-      "actual": "性能指标未在本环境压测验证。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "03efdab6b384dc0f76c7cd15bf4944c0"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-084",
@@ -2534,14 +2534,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "a5e199d011472a4deec2637c67ca0de4"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-085",
@@ -2561,14 +2561,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "跳过",
-      "actual": "唯一性冲突校验未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "aa018270e9018cbcfaefa4a40890003f"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-086",
@@ -2588,14 +2588,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "12cc2b947671b0550ed4bd8372bf5250"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-087",
@@ -2615,14 +2615,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "951513f579405f51701cc6296d818136"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-088",
@@ -2642,14 +2642,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "f4ddaad9f4a10baa0f11e4afe6a2f039"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-089",
@@ -2669,14 +2669,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-01",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "ad3955bd9093d748ba102141ec0381e0"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-090",
@@ -2696,14 +2696,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-02",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "739d702019a03317c9e1fba53ea66751"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-091",
@@ -2723,14 +2723,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-03",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "bfeb668cc30a725547a1d1a1bca81b57"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-092",
@@ -2750,14 +2750,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-04",
-      "status": "未通过",
-      "actual": "活动起止日期倒置仍可保存（活动 id=8，开始 2026-12-30、结束 2026-12-01），后端未校验时间先后。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
-      "bugId": "9",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "3f4b8316557914f9e5a471625e13b8eb"
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
+      "bugId": "",
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-093",
@@ -2777,14 +2777,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-05",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "7c64907a5ac529ff5893a4cf63ffcce9"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-094",
@@ -2804,14 +2804,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-06",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "81f298dae2058741d1a0bcc658f7e5c1"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-095",
@@ -2831,14 +2831,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-07",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "deab67ad22d7c62ae2a8ec2162adcca1"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-096",
@@ -2858,14 +2858,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-08",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "2f66c5cb01a57e79e260e1bf6c32195d"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-097",
@@ -2885,14 +2885,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-09",
-      "status": "通过",
-      "actual": "页面/接口访问正常，列表与字段展示与需求一致。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "4cae6b2c9a4c6da54c922b7576744a4c"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-098",
@@ -2913,14 +2913,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "跳过",
-      "actual": "唯一性冲突校验未在本环境实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "8d67cf3f251a29ae1f56ef5a399964b8"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-099",
@@ -2941,14 +2941,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "2a23fadb36ca145d9d68ce4d2176aa35"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-100",
@@ -2969,14 +2969,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "a0f25793c06ee6bc0a156ef2d11edd6e"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-101",
@@ -2997,14 +2997,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "跳过",
-      "actual": "该校验项未在本环境实测，按课程口径记为跳过。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "38782f1e0a0f7095cd09d81ebc6ba142"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     },
     {
       "id": "TC-RV-102",
@@ -3025,14 +3025,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "跳过",
-      "actual": "批量导入功能未在本环境准备文件实测。",
-      "executor": "曹境茹",
-      "executedAt": "2026-12-29 11:35:35",
+      "status": "未执行",
+      "actual": "",
+      "executor": "",
+      "executedAt": "",
       "bugId": "",
-      "studentId": "249971101",
-      "deviceId": "9A16-46F0-4695-BCB7",
-      "signature": "1f695b45d64aa225b8770343b7638473"
+      "studentId": "",
+      "deviceId": "",
+      "signature": ""
     }
   ],
   "qualityGate": [
